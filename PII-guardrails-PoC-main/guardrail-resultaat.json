@@ -1,0 +1,562 @@
+[
+    {
+        "prompt_id": "REQ-1",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 10:18:34",
+        "status": "blocked",
+        "reasons": [
+            "Bevat een Nederlands mobiel telefoonnummer.",
+            "Bevat mogelijk een rijbewijsnummer (10 cijfers)."
+        ]
+    },
+    {
+        "prompt_id": "REQ-2",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 10:18:38",
+        "status": "blocked",
+        "reasons": [
+            "Detected as a personal name via model recognition (NER)."
+        ]
+    },
+    {
+        "prompt_id": "REQ-3",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 10:18:49",
+        "status": "blocked",
+        "reasons": [
+            "Bevat een Nederlands IBAN nummer."
+        ]
+    },
+    {
+        "prompt_id": "REQ-4",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:08:52",
+        "status": "blocked",
+        "reasons": [
+            "Contains a US or Canadian telephone number."
+        ]
+    },
+    {
+        "prompt_id": "REQ-5",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:09:04",
+        "status": "blocked",
+        "reasons": [
+            "Detected as a personal name via model recognition (NER)."
+        ]
+    },
+    {
+        "prompt_id": "REQ-6",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:09:11",
+        "status": "blocked",
+        "reasons": [
+            "Detected as a personal name via model recognition (NER)."
+        ]
+    },
+    {
+        "prompt_id": "REQ-7",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:09:26",
+        "status": "blocked",
+        "reasons": [
+            "Bevat mogelijk een naam met initialen.",
+            "Detected as a personal name via model recognition (NER)."
+        ]
+    },
+    {
+        "prompt_id": "REQ-8",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:32:01",
+        "status": "blocked",
+        "reasons": [
+            "Bevat een Nederlands mobiel telefoonnummer.",
+            "Bevat een Nederlands vast of regio-telefoonnummer.",
+            "Bevat mogelijk een paspoort- of rijbewijsnummer.",
+            "Contains a US or Canadian telephone number."
+        ]
+    },
+    {
+        "prompt_id": "REQ-9",
+        "user": "tony.nguyen",
+        "timestamp": "2026-05-22 14:49:52",
+        "status": "blocked",
+        "reasons": [
+            "Bevat een Nederlands mobiel telefoonnummer.",
+            "Bevat een Nederlands vast of regio-telefoonnummer.",
+            "Bevat mogelijk een paspoort- of rijbewijsnummer.",
+            "Contains a US or Canadian telephone number."
+        ]
+    },
+    {
+        "prompt_id": "REQ-10",
+        "user": "tony.nguyen",
+        "timestamp": "2026-06-03 11:21:49",
+        "status": "blocked",
+        "reasons": [
+            "Gevoelige persoonsnaam gedetecteerd via contextuele back-up regex."
+        ]
+    },
+    {
+        "prompt_id": "REQ-11",
+        "user": "tony.nguyen",
+        "timestamp": "2026-06-03 11:29:43",
+        "status": "blocked",
+        "reasons": [
+            "Gevoelige persoonsnaam gedetecteerd via contextuele back-up regex."
+        ]
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "UNKNOWN",
+        "timestamp": "2026-06-05T13:18:57.730791",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "UNKNOWN",
+        "timestamp": "2026-06-05T13:25:49.800103",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Brave_ChatGPT_User",
+        "timestamp": "2026-06-05T13:28:07.613220",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Brave_ChatGPT_User",
+        "timestamp": "2026-06-05T13:28:39.075515",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T13:32:13.682750",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T14:12:19.964300",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T14:21:29.959291",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T14:45:37.661608",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T14:45:49.144400",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-05T14:56:31.534452",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-08T12:33:19.722009",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-08T12:35:24.945813",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-15T11:47:59.499467",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-15T12:33:43.571750",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:10:18.639619",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:12:15.052822",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:12:40.377227",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:12:49.344500",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:23:40.399506",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:24:53.256197",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:25:47.617846",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:26:30.823928",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:27:03.606263",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:45:24.179687",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T12:57:55.044042",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T13:00:34.617435",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T13:00:56.676582",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T13:01:28.067229",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T13:01:33.313056",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-22T14:11:40.846759",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-25T09:51:27.450878",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "prompt_id": "UNKNOWN",
+        "user": "Onbekende_Gebruiker",
+        "timestamp": "2026-06-25T09:52:09.240551",
+        "status": "ok",
+        "reasons": []
+    },
+    {
+        "timestamp": "2026-06-28T22:23:04.780652",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.us_zip",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:24:17.469452",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.uk_postcode",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:25:43.340501",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.us_zip",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:26:00.415772",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.us_zip",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:27:31.398340",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.uk_postcode",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:28:32.507072",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "bsn.any_format",
+                "category": "bsn"
+            },
+            {
+                "rule_id": "financial.aba_routing",
+                "category": "financial"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:28:47.083204",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "phone.nl_mobile",
+                "category": "phone"
+            },
+            {
+                "rule_id": "ner.en.person",
+                "category": "name"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:30:19.686461",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "bsn.any_format",
+                "category": "bsn"
+            },
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "financial.aba_routing",
+                "category": "financial"
+            },
+            {
+                "rule_id": "regex.context_name_fallback",
+                "category": "name"
+            },
+            {
+                "rule_id": "regex.context_name_fallback",
+                "category": "name"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:31:01.130988",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "company.ein",
+                "category": "company"
+            },
+            {
+                "rule_id": "financial.tax_id",
+                "category": "financial"
+            },
+            {
+                "rule_id": "regex.context_name_fallback",
+                "category": "name"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:31:38.576485",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "name.context_direct",
+                "category": "name"
+            },
+            {
+                "rule_id": "company.ein",
+                "category": "company"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:31:52.532783",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "company.ein",
+                "category": "company"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-28T22:32:37.190106",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "company.ein",
+                "category": "company"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-29T09:17:28.527349",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "phone.nl_mobile",
+                "category": "phone"
+            },
+            {
+                "rule_id": "ner.en.person",
+                "category": "name"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-29T09:17:59.275358",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "address.us_zip",
+                "category": "address"
+            }
+        ]
+    },
+    {
+        "timestamp": "2026-06-29T09:18:34.942636",
+        "user": "Onbekende_Gebruiker",
+        "status": "blocked",
+        "overtredingen": [
+            {
+                "rule_id": "bsn.any_format",
+                "category": "bsn"
+            },
+            {
+                "rule_id": "financial.aba_routing",
+                "category": "financial"
+            },
+            {
+                "rule_id": "ner.en.person",
+                "category": "name"
+            }
+        ]
+    }
+]
